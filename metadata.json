@@ -1,0 +1,6 @@
+{
+  "name": "AI Traffic Wave Predictor",
+  "description": "سامانه هوشمند پیش‌بینی امواج ترافیکی، تحلیل انتشار تراکم و بهینه‌سازی زمان‌بندی چراغ‌های راهنمایی در شبکه شهری",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
